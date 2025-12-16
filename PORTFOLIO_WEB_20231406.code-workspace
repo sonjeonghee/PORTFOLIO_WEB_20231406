@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../SPRING_20231406-main"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"java.errors.incompleteClasspath.severity": "ignore",
+		"java.trace.server": "off",
+		"java.server.launchMode": "LightWeight",
+		"extensions.ignoreRecommendations": true
+	}
+}
